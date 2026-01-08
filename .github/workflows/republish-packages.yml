@@ -1,6 +1,7 @@
 name: Republish Package with Org Replacement
 
 on:
+  workflow_call: 
   workflow_dispatch:
     inputs:
       tag:
